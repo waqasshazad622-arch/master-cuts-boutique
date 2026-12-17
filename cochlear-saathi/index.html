@@ -56,6 +56,7 @@ ol{padding-right:24px}
     </div>
     <a class="dl" href="https://drive.usercontent.google.com/download?id=17PEQGHih6LKgJccurOWCn_4ySA_Gh-to&amp;export=download&amp;confirm=t">⬇️ ایپ ڈاؤن لوڈ کریں</a>
     <div class="count">اب تک <b id="installs" class="en">…</b> لوگوں نے یہ ایپ انسٹال کی ہے 🎉</div>
+    <div class="count">یہ صفحہ <b id="pageviews" class="en">…</b> دفعہ دیکھا گیا ہے 👀</div>
   </div>
 
   <div class="card">
@@ -106,6 +107,10 @@ fetch('https://abacus.jasoncameron.dev/get/cochlear-saathi-waqas/installs')
   .then(function(r){return r.json();})
   .then(function(d){ if(d && typeof d.value==='number') document.getElementById('installs').textContent=d.value; })
   .catch(function(){ document.getElementById('installs').textContent=''; });
+fetch('https://abacus.jasoncameron.dev/hit/cochlear-saathi-waqas/pageviews')
+  .then(function(r){return r.json();})
+  .then(function(d){ if(d && typeof d.value==='number') document.getElementById('pageviews').textContent=d.value; })
+  .catch(function(){ document.getElementById('pageviews').textContent=''; });
 </script>
 </body>
 </html>
